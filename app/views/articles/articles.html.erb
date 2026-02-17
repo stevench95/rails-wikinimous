@@ -1,0 +1,9 @@
+
+<div class="container">
+<% @articles.each do |article|%>
+<div class="articles-container">
+<h2><%= link_to ("#{article.title}"), article_path(article["id"]) %></h2>
+<h3><%= truncate(strip_tags(article.content), length: 50, separator: ' ') %></h3>
+</div>
+<% end %>
+</div>
